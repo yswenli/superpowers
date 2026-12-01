@@ -5,3 +5,17 @@
 node_modules/
 inspo
 triage/
+.luban-agent/config.json
+.luban-agent/rag-config.json
+.luban-agent/rules/base-behavior.json
+.luban-agent/rules/memory-recall.json
+.luban-agent/rules/path-access.json
+.luban-agent/skills/brainstorming/SKILL.md
+.luban-agent/skills/code-explain/SKILL.md
+.luban-agent/skills/code-refactor/SKILL.md
+.luban-agent/skills/code-review/SKILL.md
+.luban-agent/skills/debug-assistant/SKILL.md
+.luban-agent/skills/documentation/SKILL.md
+.luban-agent/skills/find-skills/SKILL.md
+.luban-agent/skills/git-commit/SKILL.md
+.luban-agent/skills/test-generation/SKILL.md
